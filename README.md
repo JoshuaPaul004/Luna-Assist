@@ -81,6 +81,6 @@ Open `start.html` in a browser. Click the mic button to start interaction with L
 ---
 
 
-- Developed by Josfer Dsouza
+- Developed by Joshua Paul.E
 
 
